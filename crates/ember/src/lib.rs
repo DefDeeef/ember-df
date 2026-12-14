@@ -1,5 +1,7 @@
 pub mod codec;
 pub mod error;
+pub mod lexer;
+pub mod parser;
 
 pub use codec::{decode_template, encode_template};
 pub use error::Result;
